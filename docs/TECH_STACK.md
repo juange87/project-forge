@@ -1,0 +1,95 @@
+# Tech Stack
+
+> Decisiones tecnológicas del proyecto. El agente lee esto para saber qué tecnologías usar.
+> Generado por el wizard de inicialización.
+
+## Resumen
+
+| Componente | Tecnología | Justificación |
+|------------|-----------|---------------|
+| Backend | {stack} | {razón} |
+| Web | {framework} | {razón} |
+| Android | Kotlin + Jetpack Compose | Estándar del equipo |
+| iOS | SwiftUI | Nativo, mejor UX |
+| Base de datos | {BD} | {razón} |
+| Caché | {Redis/otro/N/A} | {razón} |
+| Auth | {estrategia} | {razón} |
+| CI/CD | {herramienta} | {razón} |
+| Hosting | {plataforma} | {razón} |
+| Storage | {S3/R2/otro} | {razón} |
+
+## Backend: {stack}
+
+### Versión
+{versión del runtime/framework}
+
+### Dependencias principales
+| Librería | Uso |
+|----------|-----|
+| {librería} | {para qué se usa} |
+
+### Estructura del proyecto
+```
+{estructura de carpetas específica del stack}
+```
+
+## Web: {framework}
+
+### Versión
+{versión}
+
+### Dependencias principales
+| Librería | Uso |
+|----------|-----|
+| {librería} | {para qué se usa} |
+
+## Android: Kotlin + Jetpack Compose
+
+### Versiones
+- Kotlin: {versión}
+- Compose BOM: {versión}
+- minSdk: {versión}
+- targetSdk: {versión}
+
+### Dependencias principales
+| Librería | Uso |
+|----------|-----|
+| {librería} | {para qué se usa} |
+
+## iOS: SwiftUI
+
+### Versiones
+- Swift: {versión}
+- iOS mínimo: {versión}
+- Xcode: {versión}
+
+### Dependencias principales (SPM)
+| Librería | Uso |
+|----------|-----|
+| {librería} | {para qué se usa} |
+
+## Base de datos: {BD}
+
+### Versión
+{versión}
+
+### Esquema inicial
+Ver `docs/DATA_MODEL.md`
+
+## Infraestructura
+
+### Docker
+- Docker Compose para desarrollo local
+- Dockerfiles en `infrastructure/docker/`
+
+### CI/CD
+- Pipeline en `infrastructure/ci/`
+- Triggers: push a main, PRs
+
+### Hosting
+- {detalles de hosting}
+- {URLs de entornos: dev, staging, prod}
+
+## Variables de entorno
+
+Ver `.env.example` para la lista completa de variables necesarias.
