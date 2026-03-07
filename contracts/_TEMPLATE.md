@@ -9,6 +9,9 @@
 ## Spec relacionada
 {Ruta a la spec en docs/specs/ — o "N/A" si es una tarea simple}
 
+## Diseño relacionado
+{Ruta a docs/designs/{feature}.md — o "N/A" si no tiene componente visual}
+
 ## Plataformas afectadas
 - [ ] Backend
 - [ ] Web
@@ -54,11 +57,22 @@
 
 ---
 
+## Criterios de diseño (si hay componente visual)
+- [ ] UI coincide con el diseño aprobado en `docs/designs/`
+- [ ] Componentes del design system usados correctamente
+- [ ] Estados visuales implementados (loading, empty, error, success)
+- [ ] Accesibilidad: contraste, tamaños de tap, labels
+
+> Elimina esta sección si la tarea no tiene componente visual.
+
+---
+
 ## Checklist de integración
 - [ ] Todos los tests nuevos pasan
 - [ ] Tests existentes no se han roto
 - [ ] `docs/API_CONTRACT.md` actualizado (si cambió la API)
 - [ ] `docs/DATA_MODEL.md` actualizado (si cambió el modelo)
+- [ ] `docs/DESIGN_SYSTEM.md` actualizado (si hay componentes nuevos)
 - [ ] Sin errores de lint en plataformas afectadas
 - [ ] Compilación exitosa en plataformas afectadas
 - [ ] Self-review completado (`.claude/rules/code-review.md`)
