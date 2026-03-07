@@ -8,12 +8,20 @@
 > Ejemplo con todas las plataformas:
 
 ```
-┌─────────────┐     ┌─────────────┐     ┌─────────────┐
-│   Android    │     │     Web     │     │     iOS     │
-│   (Compose)  │     │ ({framework})│    │  (SwiftUI)  │
-└──────┬───────┘     └──────┬──────┘     └──────┬──────┘
-       │                    │                    │
-       └────────────┬───────┴───────┬────────────┘
+┌─────────────┐  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐
+│   Android    │  │     Web     │  │     iOS     │  │  Web Admin  │
+│   (Compose)  │  │ ({framework})│ │  (SwiftUI)  │  │ (backoffice)│
+└──────┬───────┘  └──────┬──────┘  └──────┬──────┘  └──────┬──────┘
+       │                 │                 │                │
+       └────────┬────────┴────────┬────────┘                │
+                │                 │                         │
+                ▼                 ▼                         ▼
+          ┌──────────┐     ┌──────────┐              ┌──────────┐
+          │ REST API │     │WebSocket │              │Admin API │
+          │ /api/v1  │     │ (si WS)  │              │/admin/v1 │
+          └────┬─────┘     └────┬─────┘              └────┬─────┘
+               │                │                         │
+               └────────┬───────┴─────────┬───────────────┘
                     │               │
                     ▼               ▼
               ┌───────────┐   ┌──────────┐
@@ -66,6 +74,13 @@
 
 ### Web (si activo)
 - **Patrón**: {según framework — Components + Hooks/Composables/Stores}
+
+### Web Admin / Backoffice (si activo)
+- **Patrón**: {según framework — puede ser React Admin, custom dashboard, etc.}
+- **Separación**: Proyecto independiente en `platforms/web-admin/`, NO comparte código con `platforms/web/`
+- **API**: Consume rutas admin del backend (`/admin/v1/...`)
+- **Auth**: Login separado, requiere rol admin
+- **Layout**: Sidebar navigation + header + content area (típico de backoffice)
 
 ## Comunicación entre componentes
 

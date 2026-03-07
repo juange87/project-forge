@@ -88,6 +88,7 @@ project-forge/
 ├── platforms/                   # Código fuente por plataforma
 │   ├── backend/
 │   ├── web/
+│   ├── web-admin/               # Backoffice (si activo)
 │   ├── android/
 │   └── ios/
 ├── shared/                      # Definiciones compartidas
@@ -121,6 +122,7 @@ Cualquier combinación es válida — desde un proyecto solo Android hasta las 4
 
 - **Backend**: Ktor, Spring Boot, NestJS, FastAPI, Go, etc.
 - **Web**: Next.js, Nuxt, SvelteKit, Remix, etc.
+- **Web Admin / Backoffice**: Panel de administración independiente (mismo framework que web o diferente: React Admin, custom, etc.)
 - **Android**: Kotlin + Jetpack Compose (DI, networking y DB se eligen en init)
 - **iOS**: SwiftUI nativo (networking, DI y DB se eligen en init)
 - **Base de datos**: PostgreSQL, MongoDB, MySQL, SQLite, etc.

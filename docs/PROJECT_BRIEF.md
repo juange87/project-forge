@@ -22,8 +22,15 @@
 ## Plataformas activas
 - [ ] Backend
 - [ ] Web
+- [ ] Web Admin / Backoffice
 - [ ] Android
 - [ ] iOS
+
+## Backoffice (si activo)
+- **¿Qué se gestiona?**: {usuarios, contenido, pedidos, configuración, etc.}
+- **¿Quién lo usa?**: {admins internos, moderadores, soporte, operaciones}
+- **¿Dashboard?**: {sí/no — qué métricas}
+- **¿Acceso restringido?**: {VPN, IP whitelist, solo auth fuerte}
 
 ## Features base activadas
 - [ ] Autenticación

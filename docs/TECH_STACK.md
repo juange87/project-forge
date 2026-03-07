@@ -14,6 +14,7 @@
 |------------|-----------|---------------|
 | Backend | {stack} | {razón} |
 | Web | {framework} | {razón} |
+| Web Admin | {framework} | {razón} |
 | Android | {Kotlin + Compose, DI, networking} | {razón} |
 | iOS | {SwiftUI, iOS min, networking} | {razón} |
 | Base de datos | {BD} | {razón} |
@@ -49,6 +50,24 @@
 | Librería | Uso |
 |----------|-----|
 | {librería} | {para qué se usa} |
+
+## Web Admin / Backoffice: {framework} (si activo)
+
+### Versión
+{versión}
+
+### Relación con Web pública
+{Mismo framework / Framework diferente / No hay web pública}
+
+### Dependencias principales
+| Librería | Uso |
+|----------|-----|
+| {librería} | {para qué se usa} |
+
+### Características del backoffice
+- **Dashboard**: {sí/no}
+- **Gestión de entidades**: {lista de lo que se administra}
+- **Framework admin**: {React Admin, custom, etc.}
 
 ## Android: Kotlin + Jetpack Compose (si activo)
 

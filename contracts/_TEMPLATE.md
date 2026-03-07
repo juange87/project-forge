@@ -15,6 +15,7 @@
 ## Plataformas afectadas
 - [ ] Backend
 - [ ] Web
+- [ ] Web Admin / Backoffice
 - [ ] Android
 - [ ] iOS
 
@@ -44,6 +45,10 @@
 ### Web
 - [ ] {Test o verificación específica}
 - [ ] {Test o verificación específica}
+
+### Web Admin
+- [ ] {Test o verificación específica}
+- [ ] {Verificación de permisos admin}
 
 ### Android
 - [ ] {Test o verificación específica}
