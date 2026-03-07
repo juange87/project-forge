@@ -4,6 +4,9 @@
 
 ## Diagrama de componentes
 
+> El wizard generará un diagrama adaptado a las plataformas activas del proyecto.
+> Ejemplo con todas las plataformas:
+
 ```
 ┌─────────────┐     ┌─────────────┐     ┌─────────────┐
 │   Android    │     │     Web     │     │     iOS     │
@@ -38,29 +41,35 @@
           └──────────┘ └──────┘ └────────┘
 ```
 
-> El wizard actualizará este diagrama con los componentes reales del proyecto.
+> El wizard adaptará este diagrama eliminando componentes no activos.
+> Ej: un proyecto solo Android podría tener solo el bloque Android + Backend,
+> o solo Android standalone sin backend.
 
 ## Patrones de arquitectura
 
-### Backend
+> Solo incluir las plataformas activas. El wizard eliminará las que no apliquen.
+
+### Backend (si activo)
 - **Patrón**: {Layered / Hexagonal / Clean Architecture}
 - **Capas**: Controller → Service → Repository → DataSource
 - **Principio**: Dependencias apuntan hacia adentro (domain no conoce infra)
 
-### Android
-- **Patrón**: MVVM con capas (Clean-ish Architecture)
+### Android (si activo)
+- **Patrón**: {MVVM / MVI} (decidido en init)
 - **Capas**: UI (Compose) → ViewModel → UseCase → Repository → DataSource
 - **Módulos**: app, core/*, features/*
 
-### iOS
+### iOS (si activo)
 - **Patrón**: MVVM
 - **Capas**: View (SwiftUI) → ViewModel → Repository → DataSource
 - **Estructura**: App, Core/*, Features/*
 
-### Web
+### Web (si activo)
 - **Patrón**: {según framework — Components + Hooks/Composables/Stores}
 
 ## Comunicación entre componentes
+
+> Adaptar a las plataformas activas.
 
 | De | A | Protocolo | Formato |
 |----|---|-----------|---------|
@@ -70,11 +79,11 @@
 | Backend | Cache | Redis protocol | Key-value |
 | Backend | Storage | HTTPS (S3 API) | Binario |
 
-## Autenticación
+## Autenticación (si aplica)
 
-- **Método**: {JWT / OAuth2 / etc.}
+- **Método**: {JWT / OAuth2 / Firebase Auth / etc.}
 - **Flujo**: {descripción del flujo de auth}
-- **Almacenamiento del token**:
+- **Almacenamiento del token** (solo plataformas activas):
   - Web: {httpOnly cookie / localStorage}
   - Android: {EncryptedSharedPreferences / DataStore}
   - iOS: {Keychain}

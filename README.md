@@ -39,10 +39,11 @@ El agente detectará que el proyecto no está inicializado y ejecutará el wizar
 
 El wizard te guiará por:
 1. Definición del dominio y usuarios
-2. Selección de plataformas
-3. Decisión del stack tecnológico (el agente recomienda según tus requisitos)
-4. Generación de documentación y estructura
-5. Configuración de infraestructura
+2. Selección de plataformas (cualquier combinación de backend, web, Android, iOS)
+3. Decisión del stack de cada plataforma (el agente recomienda según tus requisitos)
+4. Generación de documentación, estructura y reglas adaptadas
+5. Limpieza de plataformas no activas
+6. Configuración de infraestructura
 
 ### 4. Empieza a desarrollar
 Usa los comandos del agente:
@@ -114,16 +115,15 @@ project-forge/
 8. Contrato completado → contracts/completed/
 ```
 
-## Plataformas fijas
+## Plataformas (todas configurables en /init)
 
-- **Android**: Kotlin + Jetpack Compose (MVVM, modularizado)
-- **iOS**: SwiftUI nativo (MVVM)
-
-## Plataformas configurables (se deciden en /init)
+Cualquier combinación es válida — desde un proyecto solo Android hasta las 4 plataformas:
 
 - **Backend**: Ktor, Spring Boot, NestJS, FastAPI, Go, etc.
 - **Web**: Next.js, Nuxt, SvelteKit, Remix, etc.
-- **Base de datos**: PostgreSQL, MongoDB, MySQL, etc.
+- **Android**: Kotlin + Jetpack Compose (DI, networking y DB se eligen en init)
+- **iOS**: SwiftUI nativo (networking, DI y DB se eligen en init)
+- **Base de datos**: PostgreSQL, MongoDB, MySQL, SQLite, etc.
 
 ## Mantenimiento del template
 

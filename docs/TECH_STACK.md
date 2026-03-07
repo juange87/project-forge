@@ -3,20 +3,27 @@
 > Decisiones tecnológicas del proyecto. El agente lee esto para saber qué tecnologías usar.
 > Generado por el wizard de inicialización.
 
+## Plataformas activas
+{Lista de plataformas seleccionadas durante la inicialización}
+
 ## Resumen
+
+> Solo incluir las plataformas activas del proyecto.
 
 | Componente | Tecnología | Justificación |
 |------------|-----------|---------------|
 | Backend | {stack} | {razón} |
 | Web | {framework} | {razón} |
-| Android | Kotlin + Jetpack Compose | Estándar del equipo |
-| iOS | SwiftUI | Nativo, mejor UX |
+| Android | {Kotlin + Compose, DI, networking} | {razón} |
+| iOS | {SwiftUI, iOS min, networking} | {razón} |
 | Base de datos | {BD} | {razón} |
 | Caché | {Redis/otro/N/A} | {razón} |
 | Auth | {estrategia} | {razón} |
 | CI/CD | {herramienta} | {razón} |
 | Hosting | {plataforma} | {razón} |
 | Storage | {S3/R2/otro} | {razón} |
+
+> Elimina las filas de plataformas que no estén activas en el proyecto.
 
 ## Backend: {stack}
 
@@ -43,7 +50,7 @@
 |----------|-----|
 | {librería} | {para qué se usa} |
 
-## Android: Kotlin + Jetpack Compose
+## Android: Kotlin + Jetpack Compose (si activo)
 
 ### Versiones
 - Kotlin: {versión}
@@ -51,17 +58,30 @@
 - minSdk: {versión}
 - targetSdk: {versión}
 
+### Decisiones de arquitectura
+- Arquitectura: {MVVM / MVI}
+- DI: {Hilt / Koin}
+- Networking: {Retrofit / Ktor Client}
+- DB local: {Room / SQLDelight / N/A}
+- Imágenes: {Coil / Glide}
+
 ### Dependencias principales
 | Librería | Uso |
 |----------|-----|
 | {librería} | {para qué se usa} |
 
-## iOS: SwiftUI
+## iOS: SwiftUI (si activo)
 
 ### Versiones
 - Swift: {versión}
 - iOS mínimo: {versión}
 - Xcode: {versión}
+
+### Decisiones de arquitectura
+- Networking: {URLSession / Alamofire}
+- DI: {Manual / Swinject / Factory}
+- DB local: {SwiftData / Core Data / Realm / N/A}
+- Imágenes: {AsyncImage / Kingfisher / Nuke}
 
 ### Dependencias principales (SPM)
 | Librería | Uso |
